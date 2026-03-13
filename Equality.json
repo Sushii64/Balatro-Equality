@@ -1,0 +1,17 @@
+{
+	"id": "equality",
+	"name": "Equality",
+	"author": ["sushii64"],
+	"description": "Powerful items to make all things perfectly equal.",
+	"prefix": "equality",
+	"main_file": "main.lua",
+	"priority": 0,
+	"badge_colour": "ac5dcf",
+	"badge_text_colour": "ffffff",
+	"display_name": "Sushii64",
+	"version": "1.0.0",
+	"dependencies": [
+		"Steamodded (>=1.*)",
+		"Lovely (>=0.6)",
+	]
+}
