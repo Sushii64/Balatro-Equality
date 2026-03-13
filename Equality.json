@@ -6,10 +6,10 @@
 	"prefix": "equality",
 	"main_file": "main.lua",
 	"priority": 0,
-	"badge_colour": "ac5dcf",
+	"badge_colour": "586473",
 	"badge_text_colour": "ffffff",
 	"display_name": "Sushii64",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"dependencies": [
 		"Steamodded (>=1.*)",
 		"Lovely (>=0.6)",
