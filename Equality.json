@@ -11,7 +11,7 @@
 	"display_name": "Sushii64",
 	"version": "1.0.1",
 	"dependencies": [
-		"Steamodded (>=1.*)",
+		"Steamodded",
 		"Lovely (>=0.6)",
 	]
 }
